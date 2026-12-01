@@ -1,0 +1,19 @@
+{
+  "name": "advent-of-code",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "solve": "bun scripts/solve.ts",
+    "new": "bun scripts/new.ts",
+    "test": "bun test",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "check": "oxlint && oxfmt --check && tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
+    "typescript": "^7.0.2"
+  }
+}

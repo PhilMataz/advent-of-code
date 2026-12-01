@@ -1,0 +1,6 @@
+node_modules
+.env
+.DS_Store
+
+# Puzzle inputs are not to be published (https://adventofcode.com/about)
+input.txt
