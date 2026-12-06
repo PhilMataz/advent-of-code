@@ -9,6 +9,8 @@ describe("2026 day 4", () => {
   });
 
   test("part 2 example", () => {
-    expect(part2(example)).toBe(16);
+    expect(
+      part2(example, { id: 1, coordinate: [11, 20] }, { id: 2, coordinate: [10, 22] }, 7)
+    ).toBe(16);
   });
 });
